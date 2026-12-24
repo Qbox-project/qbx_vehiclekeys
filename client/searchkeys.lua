@@ -52,7 +52,7 @@ local function findKeys(vehicleModel, vehicleClass, vehicle)
         searchingForKeys = false
         local success = lib.callback.await('qbx_vehiclekeys:server:findKeys', false, VehToNet(vehicle))
         if not success then
-            TriggerServerEvent('hud:server:GainStress', math.random(1, 4))
+            TriggerServerEvent('hud:server:GainStress', math.random(1, 4), true)
             exports.qbx_core:Notify(locale("notify.failed_keys"), 'error')
         end
         return success
