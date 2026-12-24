@@ -93,7 +93,7 @@ local function carjackVehicle(driver, vehicle)
             else
                 onCarjackFail(driver)
             end
-            TriggerServerEvent('hud:server:GainStress', math.random(1, 4))
+            TriggerServerEvent('hud:server:GainStress', math.random(1, 4), not success)
             Wait(2000)
             SendPoliceAlertAttempt('carjack', vehicle)
         end

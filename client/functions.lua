@@ -143,7 +143,7 @@ end
 ---Will be executed when the lock opening is successful.
 ---@param vehicle number The entity number of the vehicle.
 local function lockpickSuccessCallback(vehicle)
-    TriggerServerEvent('hud:server:GainStress', math.random(1, 4))
+    TriggerServerEvent('hud:server:GainStress', math.random(1, 4), true)
     exports.qbx_core:Notify(locale("notify.vehicle_lockedpick"), 'success')
     TriggerServerEvent('qb-vehiclekeys:server:setVehLockState', NetworkGetNetworkIdFromEntity(vehicle), 1)
 end
@@ -159,7 +159,7 @@ local function lockpickCallback(vehicle, isAdvancedLockedpick, isSuccess)
         SendPoliceAlertAttempt('carjack', vehicle)
         SetVehicleAlarm(vehicle, false)
         SetVehicleAlarmTimeLeft(vehicle, config.vehicleAlarmDuration)
-        TriggerServerEvent('hud:server:GainStress', math.random(1, 4))
+        TriggerServerEvent('hud:server:GainStress', math.random(1, 4), true)
         exports.qbx_core:Notify(locale('notify.failed_lockedpick'), 'error')
     end
 
@@ -229,7 +229,7 @@ local function hotwireCallback(vehicle, isAdvancedLockedpick, isSuccess)
         hotwireSuccessCallback(vehicle)
     else -- if player fails quickevent
         SendPoliceAlertAttempt('carjack', vehicle)
-        TriggerServerEvent('hud:server:GainStress', math.random(1, 4))
+        TriggerServerEvent('hud:server:GainStress', math.random(1, 4), true)
         exports.qbx_core:Notify(locale('notify.failed_lockedpick'), 'error')
     end
 
