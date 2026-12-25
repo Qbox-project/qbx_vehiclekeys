@@ -32,7 +32,7 @@
     "failed_keys": "Não conseguiste encontrar as chaves.",
     "fpid": "Preenche os argumentos do ID do jogador e da placa",
     "gave_keys": "Entregaste as chaves.",
-    "added_keys": "Deste a cópia das chaves para o veículo %s e para o jogador %s!",
+    "added_keys": "Deste uma cópia das chaves do veículo %s ao jogador %s!",
     "keys_taken": "Recebeste as chaves do veículo!",
     "keys_removed": "Perdeste as chaves do veículo!",
     "no_keys": "Não tens as chaves deste veículo.",
