@@ -4,9 +4,9 @@ local config = require 'config.server'
 ---@return number?
 local function getClosestPlayer(src)
     local playerCoords = GetEntityCoords(GetPlayerPed(src))
-    local nearbyPlayers = lib.getNearbyPlayers(playerCoords, config.distanceToHandKeys)
+    local closestDistance = config.distanceToHandKeys or 3
+    local nearbyPlayers = lib.getNearbyPlayers(playerCoords, closestDistance)
     local closestPlayer
-    local closestDistance = config.distanceToHandKeys
     for i = 1, #nearbyPlayers do
         local nearbyPlayer = nearbyPlayers[i]
         if nearbyPlayer.id ~= src then
