@@ -138,7 +138,7 @@ function IsPlayerNearVehicle(source, vehicle)
     if not vehicle or vehicle == 0 or not DoesEntityExist(vehicle) then return false end
     local ped = GetPlayerPed(source)
     if ped == 0 then return false end
-    return #(GetEntityCoords(ped) - GetEntityCoords(vehicle)) <= config.distanceToVehicle
+    return #(GetEntityCoords(ped) - GetEntityCoords(vehicle)) <= (config.distanceToVehicle or 7.5)
 end
 
 exports('IsPlayerNearVehicle', IsPlayerNearVehicle)
