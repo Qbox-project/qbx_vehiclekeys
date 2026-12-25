@@ -133,12 +133,13 @@ exports('HasKeys', HasKeys)
 ---grant themselves keys to any vehicle on the server by spoofing its network id.
 ---@param source number ID of the player
 ---@param vehicle number
+---@param extraDistance? number
 ---@return boolean
-function IsPlayerNearVehicle(source, vehicle)
+function IsPlayerNearVehicle(source, vehicle, extraDistance)
     if not vehicle or vehicle == 0 or not DoesEntityExist(vehicle) then return false end
     local ped = GetPlayerPed(source)
     if ped == 0 then return false end
-    return #(GetEntityCoords(ped) - GetEntityCoords(vehicle)) <= (config.distanceToVehicle or 7.5)
+    return #(GetEntityCoords(ped) - GetEntityCoords(vehicle)) <= (config.distanceToVehicle or 7.5) + (extraDistance or 0)
 end
 
 exports('IsPlayerNearVehicle', IsPlayerNearVehicle)

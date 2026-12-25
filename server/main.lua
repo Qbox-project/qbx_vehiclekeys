@@ -20,10 +20,13 @@ lib.callback.register('qbx_vehiclekeys:server:findKeys', function(source, netId)
     end
 end)
 
+-- Clients measure from the driver, who sits far in front of the centre of a bus
+local maxDriverOffset = 6.0
+
 lib.callback.register('qbx_vehiclekeys:server:carjack', function(source, netId, weaponTypeGroup)
     if math.type(netId) ~= 'integer' or math.type(weaponTypeGroup) ~= 'integer' then return end
     local vehicle = NetworkGetEntityFromNetworkId(netId)
-    if not IsPlayerNearVehicle(source, vehicle) then return end
+    if not IsPlayerNearVehicle(source, vehicle, maxDriverOffset) then return end
     local chance = config.carjackChance[weaponTypeGroup] or 0.5
     if math.random() <= chance then
         GiveKeys(source, vehicle)
