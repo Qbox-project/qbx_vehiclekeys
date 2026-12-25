@@ -7,7 +7,7 @@
     "addkeys_plate": "Numbrimärk",
     "addkeys_plate_help": "Numbrimärk",
     "givekeys": "givekeys",
-    "givekeys_help": "Andke võtmed kellelegi üle. Kui isikut tõendav dokument puudub, annab see lähimale inimesele või kõigile sõidukis viibijatele.",
+    "givekeys_help": "Andke võtmed kellelegi üle. Kui ID puudub, antakse need lähimale inimesele või kõigile sõidukis viibijatele.",
     "givekeys_id": "id",
     "givekeys_id_help": "Mängija ID",
     "givekeys_plate": "Numbrimärk",

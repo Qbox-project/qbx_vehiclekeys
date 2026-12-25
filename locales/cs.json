@@ -7,7 +7,7 @@
     "addkeys_plate": "SPZ",
     "addkeys_plate_help": "SPZ",
     "givekeys": "givekeys",
-    "givekeys_help": "Předejte někomu klíče. Pokud nemáte průkaz totožnosti, dejte je nejbližší osobě nebo všem ve vozidle.",
+    "givekeys_help": "Předejte někomu klíče. Pokud nezadáte ID, dostane je nejbližší osoba nebo všichni ve vozidle.",
     "givekeys_id": "ID",
     "givekeys_id_help": "ID hráče",
     "givekeys_plate": "SPZ",
