@@ -11,6 +11,7 @@ end
 exports('SetLockState', setLockState)
 
 lib.callback.register('qbx_vehiclekeys:server:findKeys', function(source, netId)
+    if math.type(netId) ~= 'integer' then return end
     local vehicle = NetworkGetEntityFromNetworkId(netId)
     if not IsPlayerNearVehicle(source, vehicle) then return end
     if math.random() <= GetVehicleConfig(vehicle).findKeysChance then
@@ -20,6 +21,7 @@ lib.callback.register('qbx_vehiclekeys:server:findKeys', function(source, netId)
 end)
 
 lib.callback.register('qbx_vehiclekeys:server:carjack', function(source, netId, weaponTypeGroup)
+    if math.type(netId) ~= 'integer' or math.type(weaponTypeGroup) ~= 'integer' then return end
     local vehicle = NetworkGetEntityFromNetworkId(netId)
     if not IsPlayerNearVehicle(source, vehicle) then return end
     local chance = config.carjackChance[weaponTypeGroup] or 0.5
@@ -31,6 +33,7 @@ lib.callback.register('qbx_vehiclekeys:server:carjack', function(source, netId, 
 end)
 
 RegisterNetEvent('qbx_vehiclekeys:server:playerEnteredVehicleWithEngineOn', function(netId)
+    if math.type(netId) ~= 'integer' then return end
     local src = source
     local vehicle = NetworkGetEntityFromNetworkId(netId)
     if not IsPlayerNearVehicle(src, vehicle) then return end
@@ -39,6 +42,7 @@ RegisterNetEvent('qbx_vehiclekeys:server:playerEnteredVehicleWithEngineOn', func
 end)
 
 RegisterNetEvent('qbx_vehiclekeys:server:tookKeys', function(netId)
+    if math.type(netId) ~= 'integer' then return end
     local src = source
     local vehicle = NetworkGetEntityFromNetworkId(netId)
     if not IsPlayerNearVehicle(src, vehicle) then return end
@@ -46,6 +50,7 @@ RegisterNetEvent('qbx_vehiclekeys:server:tookKeys', function(netId)
 end)
 
 RegisterNetEvent('qbx_vehiclekeys:server:hotwiredVehicle', function(netId)
+    if math.type(netId) ~= 'integer' then return end
     local src = source
     local vehicle = NetworkGetEntityFromNetworkId(netId)
     if not IsPlayerNearVehicle(src, vehicle) then return end
@@ -58,6 +63,7 @@ RegisterNetEvent('qb-vehiclekeys:server:breakLockpick', function(itemName)
 end)
 
 RegisterNetEvent('qb-vehiclekeys:server:setVehLockState', function(netId, state)
+    if math.type(netId) ~= 'integer' then return end
     local vehicle = NetworkGetEntityFromNetworkId(netId)
 	if type(state) ~= 'number' or not DoesEntityExist(vehicle) then return end
     if state == 2 then state = 'lock' else state = 'unlock' end
