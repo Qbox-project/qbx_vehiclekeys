@@ -6,7 +6,7 @@ local function toggleLock(vehicle)
     if not vehicle then return end
     local vehicleConfig = GetVehicleConfig(vehicle)
     if vehicleConfig.noLock or vehicleConfig.shared then return end
-    if GetIsVehicleAccessible(vehicle) then
+    if GetIsVehicleAccessible(vehicle, true) then
         Entity(cache.ped).state:set('qbx_vehiclekeys:keyFob', true, true)
 
         lib.playAnim(cache.ped, 'anim@mp_player_intmenu@key_fob@', 'fob_click', 3.0, 3.0, -1, 49)
@@ -40,7 +40,8 @@ end
 ---if the player does not have ignition access to the vehicle:
 ---check whether to give keys if engine is on
 ---disable the engine and listen for search keys if applicable to the vehicle
-local function onEnteringDriverSeat()
+---@param notifyOffDuty? boolean
+local function onEnteringDriverSeat(notifyOffDuty)
     local vehicle = cache.vehicle
     EngineBind:disable(false)
     CreateThread(function()
@@ -70,6 +71,8 @@ local function onEnteringDriverSeat()
         return
     end
 
+    if notifyOffDuty then AreKeysJobShared(vehicle) end
+
     lib.print.debug("player does not have access to vehicle ignition. Disabling engine.")
     SetVehicleNeedsToBeHotwired(vehicle, false)
     CreateThread(function()
@@ -94,7 +97,7 @@ end
 lib.onCache('seat', function(newSeat)
     if newSeat ~= -1 then return end
     Wait(0) -- needed to update cache.seat
-    onEnteringDriverSeat()
+    onEnteringDriverSeat(true)
 end)
 
 lib.onCache('vehicle', function(vehicle)
@@ -121,7 +124,7 @@ togglelocksBind = lib.addKeybind({
 })
 
 local function toggleEngine(vehicle)
-    if not GetIsVehicleAccessible(vehicle) then return end
+    if not GetIsVehicleAccessible(vehicle, true) then return end
     local engineOn = GetIsVehicleEngineRunning(vehicle)
 
     local vehicleModel = GetEntityModel(vehicle)

@@ -11,6 +11,14 @@ function AreKeysJobShared(vehicle, skipNotification)
     local jobProfile = config.sharedKeys[job.name]
     if not jobProfile then return end
 
+    local isSharedVehicleClass = jobProfile.classes
+        and jobProfile.classes[GetVehicleClass(vehicle)]
+
+    local isSharedVehicle = isSharedVehicleClass
+        or (jobProfile.vehicles
+       and jobProfile.vehicles[GetEntityModel(vehicle)])
+    if not isSharedVehicle then return end
+
     if jobProfile.requireOnDuty and not job.onduty then
         if not skipNotification then
             exports.qbx_core:Notify(locale('notify.require_on_duty'), 'error')
@@ -18,12 +26,7 @@ function AreKeysJobShared(vehicle, skipNotification)
         return
     end
 
-    local isSharedVehicleClass = jobProfile.classes
-        and jobProfile.classes[GetVehicleClass(vehicle)]
-
-    return isSharedVehicleClass
-        or (jobProfile.vehicles
-       and jobProfile.vehicles[GetEntityModel(vehicle)])
+    return true
 end
 
 ---Checks if player has vehicle keys
@@ -53,9 +56,10 @@ exports('HasKeys', HasKeys)
 
 ---Checks if player has vehicle keys of or access to the vehicle is provided as part of his job.
 ---@param vehicle number The entity number of the vehicle.
+---@param notifyOffDuty? boolean
 ---@return boolean? `true` if player has access to the vehicle, `nil` otherwise.
-function GetIsVehicleAccessible(vehicle)
-    return HasKeys(vehicle) or AreKeysJobShared(vehicle)
+function GetIsVehicleAccessible(vehicle, notifyOffDuty)
+    return HasKeys(vehicle) or AreKeysJobShared(vehicle, not notifyOffDuty)
 end
 
 local alertSend = false --Variable strictly related to sendPoliceAlertAttempt, not used elsewhere
