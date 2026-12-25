@@ -14,10 +14,10 @@
         "givekeys_plate_help": "Kenteken",
         "removekeys": "removekeys",
         "removekeys_help": "Verwijder sleutels naar een auto voor iemand.",
-        "removekeys_id": "Identiteitskaart",
+        "removekeys_id": "id",
         "removekeys_id_help": "Speler-ID",
-        "removekeys_plate": "bord",
-        "removekeys_plate_help": "Bord"
+        "removekeys_plate": "plate",
+        "removekeys_plate_help": "Kenteken"
     },
     "info": {
         "engine": "Zet motor aan/uit",
