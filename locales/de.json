@@ -14,14 +14,15 @@
     "givekeys_plate_help": "Kennzeichen",
     "removekeys": "removekeys",
     "removekeys_help": "Nimmt jemandem die Schlüssel eines Fahrzeugs ab.",
-    "remove_keys_id": "id",
-    "remove_keys_id_help": "Bürger-ID",
-    "remove_keys_plate": "kennzeichen",
-    "remove_keys_plate_help": "Kennzeichen"
+    "removekeys_id": "id",
+    "removekeys_id_help": "Bürger-ID",
+    "removekeys_plate": "kennzeichen",
+    "removekeys_plate_help": "Kennzeichen"
   },
   "info": {
     "engine": "Motor ein-/ausschalten",
     "search_keys_dispatch": "[H] - Nach Schlüssel suchen",
+    "search_keys": "Nach Fahrzeugschlüsseln suchen",
     "toggle_locks": "Fahrzeug auf-/zuschließen",
     "vehicle_theft": "Fahrzeugdiebstahl im Gange. Typ: "
   },
@@ -33,6 +34,7 @@
     "gave_keys": "Du hast die Schlüssel abgegeben.",
     "added_keys": "Du hast %s dem Spieler %s eine Kopie der Fahrzeugschlüssel gegeben!",
     "keys_taken": "Du hast die Schlüssel für das Fahrzeug erhalten!",
+    "keys_removed": "Du hast die Schlüssel für das Fahrzeug verloren!",
     "no_keys": "Du hast keine Schlüssel für das Fahrzeug!",
     "not_near": "Es ist niemand in der Nähe, der den Schlüssel bekommen könnte!",
     "vehicle_not_near": "Nicht nah genug am Fahrzeug.",
@@ -42,7 +44,9 @@
     "removed_keys": "Die Schlüssel zum Kennzeichen %s für Spieler %s wurden entfernt!",
     "removed_keys_player": "Deine Schlüssel zum Kennzeichen %s wurden entfernt!",
     "player_offline": "Dieser Spieler ist nicht online!",
-    "vehicle_is_unlocked": "Das Fahrzeug ist bereits entriegelt!"
+    "vehicle_is_unlocked": "Das Fahrzeug ist bereits entriegelt!",
+    "not_optin": "Du bist nicht für den Admin-Dienst angemeldet. (/optin zum Umschalten)",
+    "require_on_duty": "Dieses Fahrzeug ist nur für Personal im Dienst."
   },
   "progress": {
     "attempting_carjack": "Versuche, das Auto zu stehlen...",

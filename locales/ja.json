@@ -37,12 +37,16 @@
     "keys_removed": "車両の鍵を失いました！",
     "no_keys": "この車両の鍵を持っていません。",
     "not_near": "近くに鍵を渡せる人がいません。",
+    "vehicle_not_near": "車両に十分近づいていません。",
     "vehicle_locked": "車両がロックされました！",
     "vehicle_lockedpick": "ドアロックを開けることに成功しました！",
     "vehicle_unlocked": "車両がアンロックされました！",
     "removed_keys": "%sのナンバープレートの鍵が %s から削除されました！",
     "removed_keys_player": "%sのナンバープレートのあなたの鍵が削除されました！",
-    "player_offline": "このプレイヤーはオンラインではありません！"
+    "player_offline": "このプレイヤーはオンラインではありません！",
+    "vehicle_is_unlocked": "車両はすでにアンロックされています！",
+    "not_optin": "管理者モードが有効になっていません。（/optin で切り替え）",
+    "require_on_duty": "この車両は勤務中の職員専用です。"
   },
   "progress": {
     "attempting_carjack": "カージャックを試みています...",

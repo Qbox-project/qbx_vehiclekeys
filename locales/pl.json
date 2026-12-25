@@ -44,7 +44,9 @@
     "removed_keys": "Klucze do pojazdu o numerze %s dla gracza %s zostały usunięte!",
     "removed_keys_player": "Twoje klucze do pojazdu o numerze %s zostały usunięte!",
     "player_offline": "Ten gracz nie jest online!",
-    "vehicle_is_unlocked": "Pojazd jest już odblokowany!"
+    "vehicle_is_unlocked": "Pojazd jest już odblokowany!",
+    "not_optin": "Nie masz włączonego trybu administratora. (/optin, aby przełączyć)",
+    "require_on_duty": "Ten pojazd jest przeznaczony wyłącznie dla personelu na służbie."
   },
   "progress": {
     "attempting_carjack": "Próba kradzieży pojazdu...",

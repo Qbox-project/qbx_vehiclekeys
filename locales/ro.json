@@ -44,7 +44,9 @@
     "removed_keys": "Cheile pentru numărul de înmatriculare %s al jucătorului %s au fost eliminate!",
     "removed_keys_player": "Cheile tale pentru numărul de înmatriculare %s au fost eliminate!",
     "player_offline": "Acest jucător nu este online!",
-    "vehicle_is_unlocked": "Vehiculul este deja descuiat!"
+    "vehicle_is_unlocked": "Vehiculul este deja descuiat!",
+    "not_optin": "Nu ești în serviciu ca administrator. (/optin pentru a comuta)",
+    "require_on_duty": "Acest vehicul este rezervat personalului aflat în serviciu."
   },
   "progress": {
     "attempting_carjack": "Ameninți șoferul...",

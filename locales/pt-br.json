@@ -44,7 +44,9 @@
     "removed_keys": "As chaves da placa %s para o jogador %s foram removidas!",
     "removed_keys_player": "Suas chaves da placa %s foram removidas!",
     "player_offline": "Este jogador não está online!",
-    "vehicle_is_unlocked": "O veículo já está destrancado!"
+    "vehicle_is_unlocked": "O veículo já está destrancado!",
+    "not_optin": "Você não está em serviço de administrador. (/optin para alternar)",
+    "require_on_duty": "Este veículo é restrito ao pessoal em serviço."
   },
   "progress": {
     "attempting_carjack": "Tentando roubar o carro...",

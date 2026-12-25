@@ -14,14 +14,15 @@
     "givekeys_plate_help": "Placa",
     "removekeys": "removekeys",
     "removekeys_help": "Remove chaves de um veículo para alguém.",
-    "remove_keys_id": "id",
-    "remove_keys_id_help": "ID do Jogador",
-    "remove_keys_plate": "placa",
-    "remove_keys_plate_help": "Placa"
+    "removekeys_id": "id",
+    "removekeys_id_help": "ID do Jogador",
+    "removekeys_plate": "placa",
+    "removekeys_plate_help": "Placa"
   },
   "info": {
     "engine": "Ativar/Desativar Motor",
     "search_keys_dispatch": "[H] - Procurar por Chaves",
+    "search_keys": "Procurar as chaves do veículo",
     "toggle_locks": "Alternar Fechaduras do Veículo",
     "vehicle_theft": "Roubo de veículo em andamento. Tipo: "
   },
@@ -33,6 +34,7 @@
     "gave_keys": "Entregaste as chaves.",
     "added_keys": "Deste a cópia das chaves para o veículo %s e para o jogador %s!",
     "keys_taken": "Recebeste as chaves do veículo!",
+    "keys_removed": "Perdeste as chaves do veículo!",
     "no_keys": "Não tens as chaves deste veículo.",
     "not_near": "Não há ninguém por perto para entregar as chaves",
     "vehicle_not_near": "Não estás perto do veículo",
@@ -42,7 +44,9 @@
     "removed_keys": "As chaves da matrícula %s para o jogador %s foram removidas!",
     "removed_keys_player": "As tuas chaves da matrícula %s foram removidas!",
     "player_offline": "O jogador não está online!",
-	"vehicle_is_unlocked": "O veículo já está destrancado!"
+	"vehicle_is_unlocked": "O veículo já está destrancado!",
+    "not_optin": "Não estás em serviço de administrador. (/optin para alternar)",
+    "require_on_duty": "Este veículo está reservado ao pessoal em serviço."
   },
   "progress": {
     "attempting_carjack": "Tentativa de assalto ao veículo...",

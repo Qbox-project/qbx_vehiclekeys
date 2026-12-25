@@ -44,7 +44,9 @@
     "removed_keys": "Oyuncu %s için plaka %s anahtarları kaldırıldı!",
     "removed_keys_player": "Plaka %s için anahtarların kaldırıldı!",
     "player_offline": "Bu oyuncu çevrimiçi değil!",
-    "vehicle_is_unlocked": "Araç zaten kilitsiz!"
+    "vehicle_is_unlocked": "Araç zaten kilitsiz!",
+    "not_optin": "Yönetici görevinde değilsin. (/optin ile değiştir)",
+    "require_on_duty": "Bu araç yalnızca görevdeki personele özeldir."
   },
   "progress": {
     "attempting_carjack": "Araç gaspı deneniyor...",
