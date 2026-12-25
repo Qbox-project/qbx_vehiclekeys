@@ -151,6 +151,9 @@ lib.callback.register('qbx_vehiclekeys:server:giveKeys', function(source, netId)
 end)
 
 AddStateBagChangeHandler('vehicleid', '', function(bagName, _, vehicleId)
+    vehicleId = math.tointeger(vehicleId)
+    if not vehicleId then return end
+
     local vehicle = GetEntityFromStateBagName(bagName)
     if not vehicle or vehicle == 0 then return end
     local owner = exports.qbx_vehicles:GetPlayerVehicle(vehicleId)?.citizenid
