@@ -73,7 +73,7 @@ local function onEnteringDriverSeat()
     lib.print.debug("player does not have access to vehicle ignition. Disabling engine.")
     SetVehicleNeedsToBeHotwired(vehicle, false)
     CreateThread(function()
-        while not isVehicleAccessible and cache.seat == -1 do
+        while not isVehicleAccessible and cache.seat == -1 and cache.vehicle == vehicle do
             SetVehicleEngineOn(vehicle, false, true, true)
             DisableControlAction(0, 71, true)
             Wait(0)
@@ -83,6 +83,7 @@ local function onEnteringDriverSeat()
             lib.cancelProgress()
         end
         DisableKeySearch()
+        if cache.seat == -1 and cache.vehicle ~= vehicle then onEnteringDriverSeat() end
     end)
 
     if vehicleConfig.findKeysChance ~= 0.0 then
