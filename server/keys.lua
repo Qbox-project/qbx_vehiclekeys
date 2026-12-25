@@ -144,6 +144,7 @@ end
 exports('IsPlayerNearVehicle', IsPlayerNearVehicle)
 
 lib.callback.register('qbx_vehiclekeys:server:giveKeys', function(source, netId)
+    if math.type(netId) ~= 'integer' then return end
     local vehicle = NetworkGetEntityFromNetworkId(netId)
     if not IsPlayerNearVehicle(source, vehicle) then return end
     GiveKeys(source, vehicle)
