@@ -14,14 +14,15 @@
     "givekeys_plate_help": "Plaque",
     "removekeys": "removekeys",
     "removekeys_help": "Retirer les clés à un véhicule pour quelqu'un.",
-    "remove_keys_id": "id",
-    "remove_keys_id_help": "ID du joueur",
-    "remove_keys_plate": "plaque",
-    "remove_keys_plate_help": "Plaque"
+    "removekeys_id": "id",
+    "removekeys_id_help": "ID du joueur",
+    "removekeys_plate": "plaque",
+    "removekeys_plate_help": "Plaque"
   },
   "info": {
     "engine": "Allumer/Eteindre le moteur",
     "search_keys_dispatch": "[H] - Chercher les clés",
+    "search_keys": "Chercher les clés du véhicule",
     "toggle_locks": "Verrouiller/Déverrouiller le véhicule",
     "vehicle_theft": "Vol de véhicule en cours. Type: "
   },
@@ -33,6 +34,7 @@
     "gave_keys": "Vous donnez les clés.",
     "added_keys": "You gave a copy of the keys to vehicle %s to player %s!",
     "keys_taken": "Vous obtenez les clés du véhicule!",
+    "keys_removed": "Vous avez perdu les clés du véhicule!",
     "no_keys": "Vous n'avez pas de clés de ce véhicule.",
     "not_near": "Il n'y a personne à proximité.",
     "vehicle_not_near": "Not close enough to vehicle",
@@ -42,7 +44,9 @@
     "removed_keys": "The keys to plate %s for player %s have been removed!",
     "removed_keys_player": "Your keys to plate %s have been removed!",
     "player_offline": "This player is not online!",
-	"vehicle_is_unlocked": "Vehicle is already unlocked!"
+	"vehicle_is_unlocked": "Vehicle is already unlocked!",
+    "not_optin": "Vous n'êtes pas en service administrateur. (/optin pour changer)",
+    "require_on_duty": "Ce véhicule est réservé au personnel en service."
   },
   "progress": {
     "attempting_carjack": "Tentative de vol de carjack..",

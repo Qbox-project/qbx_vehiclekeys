@@ -44,7 +44,9 @@
     "removed_keys": "Nøglerne til nummerplade %s for spiller %s er blevet fjernet!",
     "removed_keys_player": "Dine nøgler til nummerplade %s er blevet fjernet!",
     "player_offline": "Denne spiller er ikke online!",
-	"vehicle_is_unlocked": "Vehicle is already unlocked!"
+	"vehicle_is_unlocked": "Vehicle is already unlocked!",
+    "not_optin": "Du er ikke tilmeldt admin-tjeneste. (/optin for at skifte)",
+    "require_on_duty": "Dette køretøj er kun for personale på vagt."
   },
   "progress": {
     "attempting_carjack": "Forsøger at kapre køretøjet...",
