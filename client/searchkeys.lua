@@ -72,16 +72,16 @@ local searchKeysKeybind = lib.addKeybind({
             isSearchLocked = true
             setSearchLabelState(false)
             local vehicle = cache.vehicle
-            local isFound
             if not GetIsVehicleAccessible(vehicle) then
-                isFound = findKeys(GetEntityModel(vehicle), GetVehicleClass(vehicle), vehicle)
+                findKeys(GetEntityModel(vehicle), GetVehicleClass(vehicle), vehicle)
                 SetTimeout(10000, function()
                     SendPoliceAlertAttempt('steal', vehicle)
                 end)
             end
             Wait(config.timeBetweenHotwires)
             isSearchLocked = false
-            setSearchLabelState(not isFound)
+            local currentVehicle = cache.vehicle
+            setSearchLabelState(currentVehicle and not GetVehicleConfig(currentVehicle).shared and not GetIsVehicleAccessible(currentVehicle))
         end
     end
 })
