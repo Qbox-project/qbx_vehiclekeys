@@ -41,7 +41,7 @@
     "vehicle_locked": "Araç kilitlendi!",
     "vehicle_lockedpick": "Kapı kilidini açmayı başardın!",
     "vehicle_unlocked": "Araç kilidi açıldı!",
-    "removed_keys": "Oyuncu %s için plaka %s anahtarları kaldırıldı!",
+    "removed_keys": "Plaka %s anahtarları oyuncu %s için kaldırıldı!",
     "removed_keys_player": "Plaka %s için anahtarların kaldırıldı!",
     "player_offline": "Bu oyuncu çevrimiçi değil!",
     "vehicle_is_unlocked": "Araç zaten kilitsiz!",
