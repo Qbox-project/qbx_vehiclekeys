@@ -256,7 +256,7 @@ local function onVehicleAttemptToEnter(vehicle)
     TriggerServerEvent('qb-vehiclekeys:server:setVehLockState', NetworkGetNetworkIdFromEntity(vehicle), lockState)
 end
 
-local isLoggedIn = false
+local isLoggedIn = LocalPlayer.state.isLoggedIn
 
 local function playerEnterVehLoop()
     CreateThread(function()
