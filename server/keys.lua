@@ -38,7 +38,7 @@ local function onPlayerUnload(src)
     logedOutTime[citizenId] = os.time()
 end
 
-RegisterNetEvent('QBCore:Server:OnPlayerUnload', onPlayerUnload)
+AddEventHandler('QBCore:Server:OnPlayerUnload', onPlayerUnload)
 
 AddEventHandler('playerDropped', function()
     onPlayerUnload(source)
